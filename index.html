@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>다음정보시스템즈 | 2026 상반기 팀워크 강화 워크숍</title>
+  <meta name="description" content="다음정보시스템즈 2026 상반기 팀워크 강화 워크숍 – 소통과 리프레시. 경기도 광주 곤지암리조트에서 함께하는 특별한 시간.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Leaflet Map (No API Key Required) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">D</span>
+        <span class="logo-text">다음정보시스템즈</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#overview" data-section="overview">개요</a></li>
+        <li><a href="#room" data-section="room">숙박안내</a></li>
+        <li><a href="#timeline" data-section="timeline">일정</a></li>
+        <li><a href="#location" data-section="location">장소</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg" style="background-image: url('./images/hero-bg.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <span class="hero-badge animate-on-scroll">다음정보시스템즈 2026</span>
+      <h1 class="hero-title animate-on-scroll">
+        팀워크 강화 워크숍
+        <span class="hero-title-accent">소통과 리프레시</span>
+      </h1>
+      <p class="hero-subtitle animate-on-scroll">
+        곤지암리조트의 싱그러운 자연 속에서<br>
+        동료와 함께 재충전하는 특별한 이틀
+      </p>
+      <div class="hero-meta animate-on-scroll">
+        <div class="hero-meta-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>2026. 06. 26 (금) ~ 27 (토)</span>
+        </div>
+        <div class="hero-meta-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>경기도 광주 · 곤지암리조트</span>
+        </div>
+      </div>
+      <a href="#overview" class="hero-cta animate-on-scroll">
+        자세히 보기
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      </a>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== OVERVIEW SECTION ========== -->
+  <section id="overview" class="section overview">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">OVERVIEW</span>
+        <h2 class="section-title">워크숍 개요</h2>
+        <p class="section-desc">프로젝트의 긴장을 내려놓고, 동료와의 진짜 소통에 집중하는 시간을 준비했습니다.</p>
+      </div>
+      <div class="overview-grid">
+        <div class="overview-card animate-on-scroll" style="--delay: 0.1s;">
+          <div class="overview-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+          </div>
+          <h3>일정</h3>
+          <p class="overview-value">2026. 06. 26 (금) ~ 27 (토)</p>
+          <span class="overview-note">1박 2일</span>
+        </div>
+        <div class="overview-card animate-on-scroll" style="--delay: 0.2s;">
+          <div class="overview-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>장소</h3>
+          <p class="overview-value">곤지암리조트</p>
+          <span class="overview-note">경기도 광주시 도척면</span>
+        </div>
+        <div class="overview-card animate-on-scroll" style="--delay: 0.3s;">
+          <div class="overview-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>참석 대상</h3>
+          <p class="overview-value">전 직원 (총 45명)</p>
+          <span class="overview-note">팀 구분 없이 자유 교류</span>
+        </div>
+        <div class="overview-card animate-on-scroll" style="--delay: 0.4s;">
+          <div class="overview-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>컨셉</h3>
+          <p class="overview-value">소통과 리프레시</p>
+          <span class="overview-note">진정한 힐링과 화합</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ROOM / CONCEPT SECTION ========== -->
+  <section id="room" class="section room">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">APPRECIATION</span>
+        <h2 class="section-title">여러분의 노고에 보답하는 특별한 휴식</h2>
+      </div>
+
+      <div class="room-intro animate-on-scroll">
+        <div class="room-intro-text">
+          <p>완전한 재충전이 최고의 성과로 이어지기에, 오직 구성원 여러분만을 위한 최상급 공간을 엄선했습니다.<br>임직원 여러분의 소중한 휴식을 위해, 리조트를 넘어선 <strong>부티크 호텔급 프리미엄 공간</strong>을 엄선했습니다. 품격 있는 환경에서 일상의 긴장을 내려놓고, 동료들과 함께 완벽한 재충전의 시간을 누리시기 바랍니다.</p>
+        </div>
+      </div>
+
+      <div class="room-showcase animate-on-scroll">
+        <div class="room-grid-detailed">
+          <!-- DELUXE ROOM -->
+          <div class="room-variant-card">
+            <div class="room-variant-image">
+              <img src="./images/room-deluxe.png" alt="디럭스 룸" loading="lazy">
+              <div class="room-variant-tag">Deluxe</div>
+            </div>
+            <div class="room-variant-info">
+              <div class="info-header">
+                <h3>디럭스</h3>
+                <span class="location">E/W 빌리지 | 115m²</span>
+              </div>
+              <ul class="specs-list">
+                <li><span>침실 형태</span> <strong>트윈 1 + 온돌 1</strong></li>
+                <li><span>구성</span> <strong>침대방, 온돌방, 거실, 욕실 1</strong></li>
+                <li><span>숙박 원칙</span> <strong>1인 1실 단독 전용</strong></li>
+              </ul>
+              <div class="room-badges">
+                <span class="badge">온돌방 포함</span>
+                <span class="badge">가족/팀 단위 추천</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- NOBLE A TYPE -->
+          <div class="room-variant-card">
+            <div class="room-variant-image">
+              <img src="./images/room-noble.png" alt="노블 A 타입" loading="lazy">
+              <div class="room-variant-tag noble">Noble A Type</div>
+            </div>
+            <div class="room-variant-info">
+              <div class="info-header">
+                <h3>노블 A 타입</h3>
+                <span class="location">E/W 빌리지 | 152m²</span>
+              </div>
+              <ul class="specs-list">
+                <li><span>침실 형태</span> <strong>더블+싱글 1 + 온돌 1</strong></li>
+                <li><span>구성</span> <strong>침대방, 온돌방, 거실, 욕실 2, 욕조</strong></li>
+                <li><span>숙박 원칙</span> <strong>1인 1실 단독 전용</strong></li>
+              </ul>
+              <div class="room-badges">
+                <span class="badge">욕조 완비</span>
+                <span class="badge">화장실 2개</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="room-allocation animate-on-scroll">
+        <h4 class="room-alloc-title">워크숍 객실 배정 원칙</h4>
+        <div class="room-alloc-visual">
+          <div class="alloc-step">
+            <div class="alloc-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <span>참석자 45명</span>
+          </div>
+          <div class="alloc-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </div>
+          <div class="alloc-step">
+            <div class="alloc-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <span>디럭스·노블급 배정</span>
+          </div>
+          <div class="alloc-arrow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </div>
+          <div class="alloc-step highlight">
+            <div class="alloc-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <span>1인 1객실 단독 사용</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TIMELINE SECTION ========== -->
+  <section id="timeline" class="section timeline">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">SCHEDULE</span>
+        <h2 class="section-title">워크숍 일정</h2>
+        <p class="section-desc">알찬 프로그램과 여유로운 자유시간의 완벽한 밸런스를 설계했습니다.</p>
+      </div>
+
+      <div class="timeline-wrapper">
+        <!-- DAY 1 -->
+        <div class="timeline-day animate-on-scroll">
+          <div class="day-header">
+            <span class="day-badge">DAY 1</span>
+            <h3>6월 26일 (금)</h3>
+            <p>소통과 화합의 날</p>
+          </div>
+          <div class="timeline-items">
+            <div class="timeline-item" style="--delay: 0.1s;">
+              <div class="timeline-time">11:30</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon travel">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 3 20 16 16 16 16 8"/><circle cx="5" cy="18" r="2"/><circle cx="14" cy="18" r="2"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>여의도 출발</h4>
+                  <p>전세버스 이동 (약 1시간 소요)</p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" style="--delay: 0.2s;">
+              <div class="timeline-time">12:30</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon meal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>중식</h4>
+                  <p>리조트 레스토랑에서 정갈한 한식 코스</p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" style="--delay: 0.3s;">
+              <div class="timeline-time">14:00</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon free">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>자유시간 & 체크인</h4>
+                  <p>객실 배정, 리조트 시설 자유 이용<br><span class="tag">수영장 · 피트니스 · 산책로</span></p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" style="--delay: 0.4s;">
+              <div class="timeline-time">16:00</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon seminar">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>비전 세미나</h4>
+                  <p>2026 하반기 비전 공유 & 팀 빌딩 활동<br><span class="tag">소통 · 공감 · 동기부여</span></p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" style="--delay: 0.5s;">
+              <div class="timeline-time">18:30</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon bbq">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12c-2-2.67-4-4-4-6a4 4 0 0 1 8 0c0 2-2 3.33-4 6z"/><path d="M12 21a8 8 0 0 0 8-8H4a8 8 0 0 0 8 8z"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>🔥 화합의 BBQ 파티</h4>
+                  <p>야외 테라스에서 펼쳐지는 바비큐 & 네트워킹<br><span class="tag">프리미엄 한우 · 해물 · 음료 무제한</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="timeline-day animate-on-scroll">
+          <div class="day-header">
+            <span class="day-badge day2">DAY 2</span>
+            <h3>6월 27일 (토)</h3>
+            <p>리프레시와 마무리</p>
+          </div>
+          <div class="timeline-items">
+            <div class="timeline-item" style="--delay: 0.1s;">
+              <div class="timeline-time">08:00</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon meal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>조식 — 황태해장국</h4>
+                  <p>속을 따뜻하게 달래주는 정성스런 해장 아침</p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" style="--delay: 0.2s;">
+              <div class="timeline-time">09:30</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon free">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>체크아웃 & 산책</h4>
+                  <p>리조트 산책로에서 힐링 마무리</p>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" style="--delay: 0.3s;">
+              <div class="timeline-time">11:00</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-card-icon travel">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 3 20 16 16 16 16 8"/><circle cx="5" cy="18" r="2"/><circle cx="14" cy="18" r="2"/></svg>
+                </div>
+                <div class="timeline-card-body">
+                  <h4>여의도 복귀</h4>
+                  <p>전세버스 탑승, 안전 귀환</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LOCATION & CONTACT SECTION ========== -->
+  <section id="location" class="section location">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">LOCATION</span>
+        <h2 class="section-title">오시는 길</h2>
+        <p class="section-desc">여의도에서 약 1시간, 접근성까지 완벽한 힐링 리조트입니다.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-map animate-on-scroll">
+          <div class="map-placeholder" id="map-area"></div>
+        </div>
+        <div class="location-info animate-on-scroll">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 3 20 16 16 16 16 8"/><circle cx="5" cy="18" r="2"/><circle cx="14" cy="18" r="2"/></svg>
+            </div>
+            <div>
+              <h4>전세버스 운행</h4>
+              <p>여의도 본사 앞 출발<br>약 <strong>1시간</strong> 소요</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>자차 이용 시</h4>
+              <p>중부고속도로 곤지암IC<br>IC 경유 약 <strong>10분</strong></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>문의처</h4>
+              <p>경영지원팀<br><strong>02-6247-8413</strong></p>
+            </div>
+          </div>
+          <a href="https://www.konjiamresort.co.kr" target="_blank" rel="noopener noreferrer" class="btn-resort" id="btn-resort-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            워크숍 장소 상세보기
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-mark">D</span>
+          <span>다음정보시스템즈</span>
+        </div>
+        <p class="footer-copy">&copy; 2026 다음정보시스템즈. 본 페이지는 내부 직원 안내용입니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
